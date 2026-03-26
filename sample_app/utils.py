@@ -13,3 +13,6 @@ def divide(a, b):
 def to_uppercase(text):
     return text.upper()
 
+def risky_divide(a, b):
+    # BUG: No check for b == 0 — bot will catch this!
+    return a / b
