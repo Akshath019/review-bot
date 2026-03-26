@@ -12,3 +12,4 @@ def divide(a, b):
 
 def to_uppercase(text):
     return text.upper()
+
